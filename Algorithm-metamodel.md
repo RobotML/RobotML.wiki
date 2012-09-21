@@ -8,7 +8,6 @@ The text written here comes from the work session that occurred between Saadia D
 2. definition of algorithm into library and execution into component
 3. definition of algorithm into library that are methods of class
 
-***
 ## definition of algorithm into component
 
 Operation can be defined in the component itself. This operation is associated or not to an opaque behaviour with or without a body. Assumption is that no body or no associated opaque behaviour mean implementation of an external algorithm. 
@@ -21,14 +20,12 @@ If there is a body that is ALF (only language defined for modelling level) then 
 
 In order to trigger these operations they have to be associated to state machines (transitions as well as states).
 
-***
 ## definition of algorithm into library
 
 A specific component called library is incuding a list of operations that are defined as explained above. These component are using only output port services in order to specify the possible provided operation. If a component is willing to use these operations, it needs to define an input service port that will be connected to the library providing these services.
 
 In order to know how to implement this library, *during deployement*, user will specify explicitly the library to be used at the component level. Then again, there is a need to define the actual target.
 
-***
 ## methods of class
 
 These operations are implemented in fact usually as methods of class (as an example consider the MRPT library, http://www.mrpt.org/). It is necessary to provide a methodology with a description of the signature of the operation able to specify it is associated to a class. The paradigm is that a class specify a datatype. Thus, when defining operation, it is needed to connect it to data type (we are not speaking here of inputs and outputs of the operation) and then in a component, if instanciating datatype, then operation are possible to use (if provided as above either through a definition inside the component or through a service port).
