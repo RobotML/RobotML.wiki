@@ -1,0 +1,1 @@
+The goal of this page is to group the different modifications that occurs between two versions of RobotML.
