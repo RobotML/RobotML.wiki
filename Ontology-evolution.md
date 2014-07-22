@@ -7,3 +7,5 @@ The goal of this page is to group the different modifications that occurs betwee
   * completion of *evolvesIn* property comment
   * move to *environment* ontology due to the fact domain has changed from *PhysicalObject* to *SolidObject*
   * move of *isAssociatedToPO* to *kernel* ontology
+  * modification of *hasAOrigin*. Domain was changed from *Frame* to *Referential*
+  * move of  *hasAOrigin* from *kernel* to *information* ontology where *Referential* concept is defined
