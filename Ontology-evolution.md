@@ -12,3 +12,5 @@ The goal of this page is to group the different modifications that occurs betwee
   * Completion of *evolvesIn* property comment and move to *environment* ontology due to the fact domain has changed from *PhysicalObject* to *SolidObject*
   * Rename *FluidObject* to *FluidicObject*
   * domain of *movesXXX* properties is no more *Agent* that is linked to volition but to mobility. Thus domain is now *Human or MobileRobot* (for the time being there is no Animal concept defined).
+  * creation of *evolvesOver*
+  * creation of one rule in *environment* ontology
