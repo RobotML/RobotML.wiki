@@ -14,4 +14,5 @@ The goal of this page is to group the different modifications that occurs betwee
   * Rename *FluidObject* to *FluidicObject*
   * domain of *movesXXX* properties is no more *Agent* that is linked to volition but to mobility. Thus domain is now *Human or MobileRobot* (for the time being there is no Animal concept defined).
   * creation of *evolvesOver*
-  * creation of one rule in *environment* ontology
+  * creation of two rules in *environment* ontology
+  * renaming of *movesOverWaterbody* to *navigatesWaterbody*
