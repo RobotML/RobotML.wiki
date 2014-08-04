@@ -1,11 +1,12 @@
 The goal of this page is to group the different modifications that occurs between two versions of RobotML. As we began the grouping job on the 2nd of July, 2014, there are no prior modifications mentioned. These modifications are also defined in the ontology itself using the *author* annotation.
 
 **RobotML 2.4**
-* modification of *ControlStationSystem* classification
-* 13/07/2014 - modification of *Robot* and creation of *AutonomousRobot*
+* 13/07/2014 
 * 20/07/2014
 * 31/07/2014
 * 04/08/2014 (finalised date for 2.4 version)
+  * Modification of *ControlStationSystem* classification
+  * Modification of *Robot* and creation of *AutonomousRobot*
   * Move of *isAssociatedToPO* to *kernel* ontology
   * Modification of *hasAOrigin*. Domain was changed from *Frame* to *Referential*
   * Move of  *hasAOrigin* from *kernel* to *information* ontology where *Referential* concept is defined
