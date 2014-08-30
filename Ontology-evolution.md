@@ -5,7 +5,7 @@ The goal of this page is to group the different modifications that occurs betwee
 * 30/08/2014
   * modification of *AutonomousRobot* (addition of information in the comment - comes from a definition issued of reference 1, page 1)
   * modification of *HybridRobot* that is no more disjoint of other mobile robots
-  * introduction of *NAO individual*. This is needed in order to verify capability to introduce the different *Robotic Systems* introduced by issue #40 .
+  * introduction of *NAO individual*. This is needed in order to verify capability to introduce the different *Robotic Systems* introduced by issue [#40](https://github.com/RobotML/RobotML/issues/40).
 
 **RobotML 2.4**
 * 13/07/2014 
