@@ -3,9 +3,11 @@ The goal of this page is to group the different modifications that occurs betwee
 **RobotML 2.6**
 * 26/08/2014
 * 30/08/2014
+* 16/09/2014
   * modification of *AutonomousRobot* (addition of information in the comment - comes from a definition issued of reference 1, page 1)
   * modification of *HybridRobot* that is no more disjoint of other mobile robots
   * introduction of *NAO individual*. This is needed in order to verify capability to introduce the different *Robotic Systems* introduced by issue [#40](https://github.com/RobotML/RobotML/issues/40).
+  * introduction of animal concept to answer issue [#42](https://github.com/RobotML/RobotML/issues/42).
 
 **RobotML 2.4**
 * 13/07/2014 
