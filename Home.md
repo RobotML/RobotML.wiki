@@ -1,5 +1,5 @@
-The RobotML Wiki page will allow to manage the ontology development. At this step, there are three pages:
+The RobotML Wiki page goal is to allow managing the ontology development. At this step, there are three pages:
 
-* [one](https://github.com/RobotML/RobotML/wiki/Ontology-evolution) dedicated to management all the modifications done to the ontology between the different versions. This management is taking place since the 2nd of July, 2014.
-* the [second](https://github.com/RobotML/RobotML/wiki/Algorithm-metamodel) is providing a needed explanation on what should be done with respect to algorithm in RobotML
-* the [third](https://github.com/RobotML/RobotML/wiki/References) one provides the references used in the other pages
+* [second](https://github.com/RobotML/RobotML/wiki/Algorithm-metamodel) is providing a needed explanation on what should be done with respect to algorithm in RobotML
+* [Releases](https://github.com/RobotML/RobotML/wiki/Ontology-evolution): this page is porviding the list of releases as well as their content. This content is linked to the issues provided in the project. This management is taking place since the 2nd of July, 2014.
+* [References](https://github.com/RobotML/RobotML/wiki/References) is providing the references used in the other pages
