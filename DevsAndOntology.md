@@ -4,6 +4,6 @@ In order for a profile to exist that allows modelling of DEVS compliant systems,
 * second step: adding DEVS concepts
 * third step: defining what concepts to put in the meta-model.
 
-The following picture illustrates the work to be done in order to integrate the DEVS theory into the ontology and what is to be done considering its use in the globl development process.
+The following picture illustrates the work to be done in order to integrate the DEVS theory into the ontology and what is to be done considering its use in the global development process. In order to find the complete description of the work, you have to go to the [Athéna-VLE project wiki](https://github.com/RobotML/Athena-VLE/wiki).
 
 ![process development schematic](https://github.com/RobotML/RobotML/wiki/resources/sourceImages-3.png)
