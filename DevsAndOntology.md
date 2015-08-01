@@ -4,7 +4,7 @@ In order for a profile to exist that allows modelling of DEVS compliant systems,
 2. Creation of DEVS ontology: As it is the ontology is not speaking of DEVS at all. A new layer based upon the System ontology is necessary in order to take this into account.
 3. Update of RobotML profile: during the first two steps, some update of the ontology could provoke the modification of the associated metamodel
 4. Creation of DEVS profile: it is necessary to define which concepts will be included in the DSL and which concepts will be described using the DSL.
-5. [[Elaboration of model-to-model trnasformation|ModelToModel]]: creating the Model-to-model transformation
+5. [[Elaboration of model-to-model transformation|ModelToModel]]: creating the Model-to-model transformation
 
 The following picture illustrates the work to be done in order to integrate the DEVS theory into the ontology and the metamodel / DSL. It also specifies what is to be done considering its use in the global development process. In order to find the complete description of the work considering what is coming after the ontology and the metamodel / DSL, you have to go to the [Athéna-VLE project wiki](https://github.com/RobotML/Athena-VLE/wiki).
 
