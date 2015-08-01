@@ -10,6 +10,6 @@ The following picture illustrates the work to be done in order to integrate the 
 
 ![process development schematic](https://github.com/RobotML/RobotML/wiki/resources/sourceImages-4.png)
 
-The following picture is ordering the different tasks with respect to their dependencies.
+The following picture is ordering the different tasks with respect to their dependencies. It is to be noted that the ontology review will go on during the complete process.
 
 ![process development ordering](https://github.com/RobotML/RobotML/wiki/resources/sourceImages-6.png)
