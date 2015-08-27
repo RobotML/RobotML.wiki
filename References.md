@@ -6,3 +6,4 @@ _These references are various and diverse._
 2. _Protege usage tutorial_: http://protege.cim3.net/cgi-bin/wiki.pl?Tutorials
 3. _Some recommanded readings_: http://ontolog.cim3.net/cgi-bin/wiki.pl?RecommendedReadingResource
 4. _Another dedicated ontology website_: http://ncor.us/
+5. _Presentation for the newby (in French)_: http://democritique.org/IT/Cours_XML-2-02_Page00.svg.xhtml
