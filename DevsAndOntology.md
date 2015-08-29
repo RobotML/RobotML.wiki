@@ -1,6 +1,6 @@
 In order for a profile to exist that allows modelling of DEVS compliant systems, there is a number of steps to follow as described below:
 
-1. Update the ontology - DEVS needs: As it is many issues remain considering the ontology. The goal of this step is to prepare the work below thus the different accomodation to be done will be linked to the needs of the DEVS ontology. 
+1. [[Update the ontology - DEVS needs|OntologyUpdateDevs]]: As it is many issues remain considering the ontology. The goal of this step is to prepare the work below thus the different accomodation to be done will be linked to the needs of the DEVS ontology. 
 2. Creation of DEVS ontology: As it is the ontology is not speaking of DEVS at all. A new layer based upon the System ontology is necessary in order to take this into account.
 3. Update of RobotML profile: during the first two steps, some update of the ontology could provoke the modification of the associated metamodel
 4. Creation of DEVS profile: it is necessary to define which concepts will be included in the DSL and which concepts will be described using the DSL.
