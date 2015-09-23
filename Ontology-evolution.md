@@ -2,6 +2,8 @@ The goal of this page is to group the different modifications that occurs betwee
 
 **RobotML 3.0**
 * 16/09/2015
+* 22/09/2015
+  * comments written for rules of kernel ontology
   * Suppression of properties *isAFunctionOfTime* that is not understable in *Evolution*
 
 **RobotML 2.6**
