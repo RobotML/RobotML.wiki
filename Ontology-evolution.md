@@ -4,9 +4,11 @@ The goal of this page is to group the different modifications that occurs betwee
 * 16/09/2015
 * 22/09/2015
 * 07/11/2015
+* 19/01/2016
   * comments written for rules of kernel ontology
   * Suppression of properties *isAFunctionOfTime* that is not understable in *Evolution*
   * Factorisation of properties at the correct level (kernel level)
+  * Work done onto the #38 Issue, *State is not State*
 
 **RobotML 2.6**
 * 26/08/2014
